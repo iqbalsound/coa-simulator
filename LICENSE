@@ -1,0 +1,26 @@
+COA Simulator - Educational Use License (v1)
+
+Copyright (c) 2026 Iqbal Uddin Khan, Assistant Professor, DIT | FEST - HU. All rights reserved.
+
+1. Permission. The author grants students and staff taking or teaching the course CS-463
+   (Computer Organization and Architecture) permission, free of charge, to install, run and copy
+   this software ("the Software") for learning, teaching and assessment.
+
+2. Redistribution. You may redistribute the unmodified Software (installers or source) for
+   non-commercial educational purposes, provided that this notice and the author's name are kept
+   intact.
+
+3. Modification and commercial use. Modified versions, derivative works, public redistribution of
+   modified versions, and any commercial use require the prior written permission of the author.
+
+4. Your work. Lab reports, source files and notes that you create with the Software belong to you.
+
+5. Third-party software. The Software is built with the Go programming language and its standard
+   library, Copyright (c) The Go Authors, distributed under the BSD 3-Clause License. The listings
+   of compiler and disassembler output that ship with the Software were produced by GCC and GNU
+   binutils on the author's machine. No other third-party code is included.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+   The simulator models a computer for teaching; run times, cache behaviour and file sizes are
+   estimates and do not replace supervised work on a real machine. IN NO EVENT SHALL THE AUTHOR BE
+   LIABLE FOR ANY CLAIM OR DAMAGES ARISING FROM USE OF THE SOFTWARE.

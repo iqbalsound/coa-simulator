@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=COA Simulator
+GenericName=CS-463 Computer Organization Lab
+Comment=Virtual labs for CS-463: simulated terminal, CPU, RAM, caches and pipelines (by Iqbal Uddin Khan)
+Exec=coa-simulator
+Icon=coa-simulator
+Terminal=false
+Categories=Education;Science;ComputerScience;
+Keywords=AIoT;IoT;MQTT;Arduino;TinyML;Sensors;
+StartupNotify=true

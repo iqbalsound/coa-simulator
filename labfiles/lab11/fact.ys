@@ -1,0 +1,9 @@
+# STUDENT TASK - Y86-64 has no multiply. Compute 5! = 120 in %rax:
+# outer loop n = 5,4,3,2, inner loop multiplies by repeated addition,
+# the code is a procedure fact called from main with n in %rdi.
+        irmovq $0x1000, %rsp
+        irmovq $5, %rdi
+        call fact
+        halt
+fact:   irmovq $1, %rax         # replace with your own procedure
+        ret

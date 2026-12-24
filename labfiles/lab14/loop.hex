@@ -1,0 +1,3 @@
+// STUDENT TASK - hand-assemble: count %rax from 3 down to 0 with subq and jne, then halt.
+// One byte per entry (two hex digits). Replace the line below.
+00

@@ -1,0 +1,4 @@
+irmovq $10, %rdx
+irmovq $3, %rax
+addq   %rdx, %rax
+halt

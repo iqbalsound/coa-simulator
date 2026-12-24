@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COA Simulator - CS-463 Computer Organization and Architecture</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+<div id="app">
+  <header id="top">
+    <button id="menuBtn" class="iconbtn only-narrow" title="Labs"></button>
+    <img src="icon-192.png" alt="" class="logo" width="34" height="34">
+    <div class="brand"><b>COA Simulator</b><span id="courseLine">CS-463 Computer Organization and Architecture</span></div>
+    <div class="grow"></div>
+    <button id="studentBtn" class="chip" title="Student details for the reports"></button>
+    <button id="profileBtn" class="chip" title="Virtual machine profile (CPU, caches, memory)"></button>
+    <button id="reportBtn" class="btn ghost" title="Download this lab's PDF report"></button>
+    <button id="themeBtn" class="iconbtn" title="Theme"></button>
+    <button id="settingsBtn" class="iconbtn" title="Settings"></button>
+    <button id="aboutBtn" class="iconbtn" title="About"></button>
+  </header>
+  <div id="body">
+    <nav id="side" aria-label="Labs"></nav>
+    <main id="main">
+      <section id="labHead"></section>
+      <div id="cols">
+        <section id="left" class="col"><div class="tabs" id="leftTabs" role="tablist"></div><div id="leftBody" class="tabbody"></div></section>
+        <section id="right" class="col"><div class="tabs" id="rightTabs" role="tablist"></div><div id="rightBody" class="tabbody"></div></section>
+      </div>
+    </main>
+  </div>
+  <div id="toast" role="status"></div>
+  <div id="modalRoot"></div>
+</div>
+<script src="icons.js"></script><script src="labdata.js"></script>
+<script src="num.js"></script><script src="mem.js"></script><script src="cpp.js"></script><script src="cparse.js"></script><script src="libc.js"></script><script src="cexec.js"></script>
+<script src="x86.js"></script><script src="y86.js"></script><script src="rv.js"></script><script src="logic.js"></script><script src="cache.js"></script><script src="gen86.js"></script>
+<script src="shell.js"></script><script src="tools.js"></script><script src="vm.js"></script><script src="hdl.js"></script><script src="gdb.js"></script>
+<script src="labs.js"></script><script src="staticapi.js"></script><script src="checks.js"></script><script src="viz.js"></script><script src="stations.js"></script><script src="stations2.js"></script><script src="app.js"></script>
+</body>
+</html>
